@@ -34,47 +34,65 @@
 
 <p>
   <b>Languages</b><br>
-  <img src="https://img.shields.io/badge/Python-3d5a78?logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/C%2B%2B-3d5a78?logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/C-3d5a78?logo=c&logoColor=white" alt="C">
-  <img src="https://img.shields.io/badge/Java-3d5a78?logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&amp;logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&amp;logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&amp;logoColor=black" alt="C">
+  <img src="https://img.shields.io/badge/MATLAB-E16737" alt="MATLAB">
+  <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&amp;logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/SQL-4479A1" alt="SQL">
 </p>
 
 <p>
   <b>Machine Learning</b><br>
-  <img src="https://img.shields.io/badge/PyTorch-3d5a78?logo=pytorch&logoColor=white" alt="PyTorch">
-  <img src="https://img.shields.io/badge/TensorFlow-3d5a78?logo=tensorflow&logoColor=white" alt="TensorFlow">
-  <img src="https://img.shields.io/badge/ONNX-3d5a78?logo=onnx&logoColor=white" alt="ONNX">
-  <img src="https://img.shields.io/badge/Keras-3d5a78?logo=keras&logoColor=white" alt="Keras">
-  <img src="https://img.shields.io/badge/scikit--learn-3d5a78?logo=scikitlearn&logoColor=white" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/Hugging%20Face-3d5a78?logo=huggingface&logoColor=white" alt="Hugging Face">
-  <img src="https://img.shields.io/badge/Weights%20%26%20Biases-3d5a78?logo=weightsandbiases&logoColor=white" alt="Weights &amp; Biases">
-  <img src="https://img.shields.io/badge/CUDA-3d5a78?logo=nvidia&logoColor=white" alt="CUDA">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&amp;logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?logo=tensorflow&amp;logoColor=white" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/ONNX-005CED?logo=onnx&amp;logoColor=white" alt="ONNX">
+  <img src="https://img.shields.io/badge/Keras-D00000?logo=keras&amp;logoColor=white" alt="Keras">
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&amp;logoColor=white" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&amp;logoColor=black" alt="Hugging Face">
+  <img src="https://img.shields.io/badge/Weights%20%26%20Biases-FFBE00?logo=weightsandbiases&amp;logoColor=black" alt="Weights &amp; Biases">
+  <img src="https://img.shields.io/badge/CUDA-76B900?logo=nvidia&amp;logoColor=white" alt="CUDA">
 </p>
 
 <p>
   <b>Scientific Computing</b><br>
-  <img src="https://img.shields.io/badge/NumPy-3d5a78?logo=numpy&logoColor=white" alt="NumPy">
-  <img src="https://img.shields.io/badge/SciPy-3d5a78?logo=scipy&logoColor=white" alt="SciPy">
-  <img src="https://img.shields.io/badge/pandas-3d5a78?logo=pandas&logoColor=white" alt="pandas">
-  <img src="https://img.shields.io/badge/Jupyter-3d5a78?logo=jupyter&logoColor=white" alt="Jupyter">
+  <img src="https://img.shields.io/badge/NumPy-013243?logo=numpy&amp;logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&amp;logoColor=white" alt="SciPy">
+  <img src="https://img.shields.io/badge/pandas-150458?logo=pandas&amp;logoColor=white" alt="pandas">
+  <img src="https://img.shields.io/badge/Matplotlib-11557C" alt="Matplotlib">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&amp;logoColor=white" alt="Jupyter">
+  <img src="https://img.shields.io/badge/h5py-2C7FB8" alt="h5py">
 </p>
 
 <p>
   <b>Robotics &amp; Perception</b><br>
-  <img src="https://img.shields.io/badge/ROS%202-3d5a78?logo=ros&logoColor=white" alt="ROS 2">
-  <img src="https://img.shields.io/badge/OpenCV-3d5a78?logo=opencv&logoColor=white" alt="OpenCV">
-  <img src="https://img.shields.io/badge/NVIDIA%20Jetson-3d5a78?logo=nvidia&logoColor=white" alt="NVIDIA Jetson">
+  <img src="https://img.shields.io/badge/ROS%202-22314E?logo=ros&amp;logoColor=white" alt="ROS 2">
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&amp;logoColor=white" alt="OpenCV">
+  <img src="https://img.shields.io/badge/NVIDIA%20Jetson-76B900?logo=nvidia&amp;logoColor=white" alt="NVIDIA Jetson">
+  <img src="https://img.shields.io/badge/ZED%20SDK-00AEEF" alt="ZED SDK">
+  <img src="https://img.shields.io/badge/Visual%20SLAM-8E44AD" alt="Visual SLAM">
+  <img src="https://img.shields.io/badge/Visual%20Odometry-C2185B" alt="Visual Odometry">
+  <img src="https://img.shields.io/badge/Sensor%20Fusion-00897B" alt="Sensor Fusion">
+  <img src="https://img.shields.io/badge/Kalman%20Filters-D84315" alt="Kalman Filters">
 </p>
 
 <p>
   <b>Development</b><br>
-  <img src="https://img.shields.io/badge/Git-3d5a78?logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/Docker-3d5a78?logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Kubernetes-3d5a78?logo=kubernetes&logoColor=white" alt="Kubernetes">
-  <img src="https://img.shields.io/badge/Linux-3d5a78?logo=linux&logoColor=white" alt="Linux">
-  <img src="https://img.shields.io/badge/CMake-3d5a78?logo=cmake&logoColor=white" alt="CMake">
-  <img src="https://img.shields.io/badge/GitHub%20Actions-3d5a78?logo=githubactions&logoColor=white" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/Django-3d5a78?logo=django&logoColor=white" alt="Django">
-  <img src="https://img.shields.io/badge/PostgreSQL-3d5a78?logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Git-F05032?logo=git&amp;logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&amp;logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&amp;logoColor=white" alt="Kubernetes">
+  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&amp;logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/CMake-064F8C?logo=cmake&amp;logoColor=white" alt="CMake">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&amp;logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Django-092E20?logo=django&amp;logoColor=white" alt="Django">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/REST%20APIs-009688" alt="REST APIs">
+</p>
+
+<p>
+  <b>Spoken</b><br>
+  <img src="https://img.shields.io/badge/English%20%28native%29-1565C0" alt="English (native)">
+  <img src="https://img.shields.io/badge/Mandarin%20%28fluent%29-C62828" alt="Mandarin (fluent)">
+  <img src="https://img.shields.io/badge/Cantonese%20%28fluent%29-AD1457" alt="Cantonese (fluent)">
+  <img src="https://img.shields.io/badge/Spanish%20%28intermediate%29-EF6C00" alt="Spanish (intermediate)">
 </p>
