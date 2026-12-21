@@ -18,17 +18,35 @@
 ### Current work
 
 - **NASA Armstrong Flight Research Center**, Student Engineer: actuator fault detection on flight-constrained hardware
-- **JHU Mars Rover Team**, Autonomous Subteam Lead: localization, visual SLAM and sensor fusion
-- **Research:** autonomous-vehicle yielding at crosswalks, and visual illusions in vision-language models
+- **[JHU Mars Rover Team](https://github.com/orgs/Johns-Hopkins-URC-Mars-Rover/repositories)**, Autonomous Subteam Lead: localization, visual SLAM and sensor fusion
+- **Research**
+  - Socially aware autonomous vehicle control
+  - How VLMs process optical illusions
 
-### Selected projects
+### Previous research
 
 | Project | Description |
 | :-- | :-- |
-| [Rubble Rescue Quadruped](https://github.com/valerieliang/rubble-rescue-quadruped) | Priority-aware search and rescue with a quadruped robot in simulation |
-| [Last-Mile Rendezvous](https://github.com/valerieliang/last-mile-rendezvous) | Multi-agent RL for truck and drone delivery (TRB 2026) |
 | [NISAR RFI Mitigation](https://github.com/valerieliang/rfi-mitigation) | Deep learning for radio interference removal in satellite radar data |
+| [Last-Mile Rendezvous](https://github.com/valerieliang/last-mile-rendezvous) | Multi-agent RL for truck and drone delivery (TRB 2026) |
+
+### Selected projects
+
+**Robotics**
+
+| Project | Description |
+| :-- | :-- |
+| [Rubble Rescue Quadruped](https://github.com/valerieliang/rubble-rescue-quadruped) | Priority-aware search and rescue with a Unitree Go2 in simulation |
+| [Franka Grasping Pipeline](https://github.com/valerieliang/ik-grasp-sim) | Classical depth-to-grasp pipeline in MuJoCo, benchmarked against an ACT policy |
+| [Allegro Hand Teleoperation](https://github.com/valerieliang/allegro-hand-webcam-teleop) | Webcam hand tracking retargeted to a simulated Allegro hand |
+
+**LLM**
+
+| Project | Description |
+| :-- | :-- |
 | [Coconut LLM Steering](https://github.com/valerieliang/steering-coconut-llm) | Steering-vector analysis of latent reasoning |
+
+More on the [projects page](https://valerieliang.github.io/projects.html).
 
 ### Skills
 
