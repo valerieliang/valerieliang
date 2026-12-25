@@ -22,6 +22,7 @@
 - **Research**
   - Socially aware autonomous vehicle control
   - How VLMs process optical illusions
+  - Surgical robotics: correcting a surgical drilling digital twin with stereo microscope point clouds
 
 ### Previous research
 
@@ -40,10 +41,11 @@
 | [Franka Grasping Pipeline](https://github.com/valerieliang/ik-grasp-sim) | Classical depth-to-grasp pipeline in MuJoCo, benchmarked against an ACT policy |
 | [Allegro Hand Teleoperation](https://github.com/valerieliang/allegro-hand-webcam-teleop) | Webcam hand tracking retargeted to a simulated Allegro hand |
 
-**LLM**
+**LLM / VLA**
 
 | Project | Description |
 | :-- | :-- |
+| Tabletop Arm VLA&nbsp;·&nbsp;**In progress** | Language-commanded SO-101 arm in MuJoCo and ROS 2: open-vocabulary perception and scripted skills built; LLM planner and VLA policy next |
 | [Coconut LLM Steering](https://github.com/valerieliang/steering-coconut-llm) | Steering-vector analysis of latent reasoning |
 
 More on the [projects page](https://valerieliang.github.io/projects.html).
