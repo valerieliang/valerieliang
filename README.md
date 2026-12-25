@@ -27,7 +27,7 @@
 
 | Project | Description |
 | :-- | :-- |
-| [NISAR RFI Mitigation](https://github.com/valerieliang/rfi-mitigation)<br>; [Report](https://github.com/valerieliang/rfi-mitigation-report) | Deep learning for radio interference removal in satellite radar data |
+| [NISAR RFI Mitigation](https://github.com/valerieliang/rfi-mitigation)&nbsp;·&nbsp;[Report](https://github.com/valerieliang/rfi-mitigation-report) | Deep learning for radio interference removal in satellite radar data |
 | [Last-Mile Rendezvous](https://github.com/valerieliang/last-mile-rendezvous) | Multi-agent RL for truck and drone delivery (TRB 2026) |
 
 ### Selected projects
