@@ -39,6 +39,7 @@
 | :-- | :-- |
 | [Rubble Rescue Quadruped](https://github.com/valerieliang/rubble-rescue-quadruped) | Priority-aware search and rescue with a Unitree Go2 in simulation |
 | [Franka Grasping Pipeline](https://github.com/valerieliang/ik-grasp-sim) | Classical depth-to-grasp pipeline in MuJoCo, benchmarked against an ACT policy |
+| [Monte Carlo EKF-SLAM Simulator](https://github.com/valerieliang/monte-carlo-slam-maps) | EKF-SLAM with Monte Carlo uncertainty-driven exploration, plus a 240-run multi-seed sweep that diagnoses filter overconfidence |
 | [Allegro Hand Teleoperation](https://github.com/valerieliang/allegro-hand-webcam-teleop) | Webcam hand tracking retargeted to a simulated Allegro hand |
 
 **LLM / VLA**
